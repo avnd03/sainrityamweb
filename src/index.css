@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-dev: "Tiro Devanagari Sanskrit", "Georgia", serif;
+
+  --color-ivory: #fffbf3;
+  --color-cream: #fff6e4;
+  --color-sand: #f7e7c8;
+  --color-paper: #fef2dd;
+
+  --color-ink: #31121b;
+  --color-deeproot: #451016;
+  --color-oxblood: #2a090f;
+  --color-maroon: #7a1e2b;
+
+  --color-crimson: #c9184a;
+  --color-rani: #e0477b;
+  --color-saffron: #f2680c;
+  --color-amberglow: #f5a300;
+  --color-peacock: #0f766e;
+  --color-violetraj: #7c3aed;
+  --color-pinkbloom: #db2877;
+
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-spin-slower: spin-slower 26s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-late: float 7s ease-in-out 1.2s infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes spin-slower {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-14px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory font-body text-ink antialiased;
+    overflow-x: clip;
+  }
+  ::selection {
+    background: #c9184a;
+    color: #fffbf3;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #fff6e4;
+  }
+  ::-webkit-scrollbar-thumb {
+    border-radius: 8px;
+    background: linear-gradient(#7a1e2b, #c9184a);
+  }
+}
+
+@layer utilities {
+  .kolam-ink {
+    background-image: radial-gradient(circle, rgba(122, 30, 43, 0.16) 1.3px, transparent 1.7px);
+    background-size: 28px 28px;
+  }
+  .kolam-light {
+    background-image: radial-gradient(circle, rgba(255, 241, 220, 0.14) 1.3px, transparent 1.7px);
+    background-size: 28px 28px;
+  }
+  .kolam-gold {
+    background-image: radial-gradient(circle, rgba(245, 163, 0, 0.28) 1.4px, transparent 1.8px);
+    background-size: 30px 30px;
+  }
+  .arch {
+    border-radius: 999px 999px 1.5rem 1.5rem;
+  }
+  .arch-sm {
+    border-radius: 999px 999px 1rem 1rem;
+  }
+  .text-rangoli {
+    background: linear-gradient(92deg, #c9184a 0%, #f2680c 45%, #f5a300 75%, #0f766e 115%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-goldrush {
+    background: linear-gradient(92deg, #f5a300 0%, #f2680c 50%, #c9184a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}

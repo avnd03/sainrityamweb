@@ -1,0 +1,5 @@
+# Sai Nrityam Academy — robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://sainrityam.in/sitemap.xml

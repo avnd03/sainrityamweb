@@ -1,0 +1,3 @@
+# SPA fallback — serves index.html for every route so BrowserRouter deep links
+# (e.g. /classes/veena) work on Netlify and compatible hosts.
+/* /index.html 200

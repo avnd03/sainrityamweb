@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Redirecting… — Sai Nrityam Academy</title>
+    <!-- SPA fallback for static hosts (e.g. GitHub Pages, generic file servers):
+         unknown routes 404 here, get folded into ?redirect=, and index.html
+         restores the real path for BrowserRouter. -->
+    <script>
+      (function () {
+        var path = window.location.pathname + window.location.search + window.location.hash;
+        if (path.charAt(0) !== "/") path = "/" + path;
+        window.location.replace("/?redirect=" + encodeURIComponent(path));
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href="/">Sai Nrityam Academy</a>…</p>
+  </body>
+</html>
